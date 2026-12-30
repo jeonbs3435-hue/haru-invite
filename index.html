@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>하루 끝, 작은 빛 하나 · 하루 끝 빛</title>
+
+  <meta name="description" content="하루를 마치고 만나는 따뜻한 이야기, 유튜브 「하루 끝 빛」 채널로 초대합니다.">
+  <meta name="theme-color" content="#FAF4E8">
+  <link rel="canonical" href="https://jeonbs3435-hue.github.io/haru-invite/">
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="하루 끝 빛">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="하루 끝, 작은 빛 하나 · 하루 끝 빛">
+  <meta property="og:description" content="하루를 마치고 만나는 따뜻한 이야기, 유튜브 「하루 끝 빛」 채널로 초대합니다.">
+  <meta property="og:url" content="https://jeonbs3435-hue.github.io/haru-invite/">
+  <meta property="og:image" content="https://jeonbs3435-hue.github.io/haru-invite/og-card.jpg">
+  <meta property="og:image:secure_url" content="https://jeonbs3435-hue.github.io/haru-invite/og-card.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="하루 끝, 작은 빛 하나 — 유튜브 「하루 끝 빛」 채널 초대장">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="하루 끝, 작은 빛 하나 · 하루 끝 빛">
+  <meta name="twitter:description" content="하루를 마치고 만나는 따뜻한 이야기, 유튜브 「하루 끝 빛」 채널로 초대합니다.">
+  <meta name="twitter:image" content="https://jeonbs3435-hue.github.io/haru-invite/og-card.jpg">
+
+  <style>
+    :root {
+      --cream-1: #FAF4E8;
+      --cream-2: #FDFBF5;
+      --ink: #1B1B3A;
+      --muted: #6B6278;
+      --red-1: #F04438;
+      --red-2: #D92D20;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      background: linear-gradient(180deg, var(--cream-1) 0%, var(--cream-2) 100%);
+      color: var(--ink);
+      font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, -apple-system, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 18px 22px;
+      text-align: center;
+      -webkit-text-size-adjust: 100%;
+    }
+    main {
+      width: 100%;
+      max-width: 430px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .card-link {
+      display: block;
+      width: 100%;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 14px 34px rgba(120, 90, 50, .16), 0 2px 8px rgba(120, 90, 50, .08);
+      background: #FFF9ED;
+      transition: transform .15s ease, box-shadow .15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .card-link:active { transform: scale(.985); }
+    .card-link:focus-visible { outline: 3px solid #E8A33D; outline-offset: 4px; }
+    .card-link img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .go-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      margin-top: 22px;
+      padding: 19px 18px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, var(--red-1) 0%, var(--red-2) 100%);
+      color: #fff;
+      font-size: 1.18rem;
+      font-weight: 800;
+      letter-spacing: -.01em;
+      text-decoration: none;
+      box-shadow: 0 10px 22px rgba(217, 45, 32, .32), inset 0 1px 0 rgba(255, 255, 255, .28);
+      transition: transform .15s ease, box-shadow .15s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .go-btn:active { transform: translateY(1px) scale(.985); box-shadow: 0 5px 12px rgba(217, 45, 32, .28); }
+    .go-btn:focus-visible { outline: 3px solid #E8A33D; outline-offset: 4px; }
+    .go-btn .play {
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-width: 8px 0 8px 13px;
+      border-color: transparent transparent transparent #fff;
+      display: inline-block;
+    }
+    .note {
+      margin: 16px 0 0;
+      font-size: .86rem;
+      line-height: 1.5;
+      color: var(--muted);
+      word-break: keep-all;
+    }
+    @media (max-height: 720px) {
+      body { justify-content: flex-start; padding-top: 18px; }
+      .go-btn { margin-top: 16px; padding: 16px 14px; font-size: 1.08rem; }
+      .note { margin-top: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="card-link" href="https://www.youtube.com/@haru-light-z5x" aria-label="유튜브 「하루 끝 빛」 채널로 이동">
+      <img src="invite.png" width="832" height="1214" alt="하루 끝 빛 유튜브 채널 초대장 — 하루 끝, 작은 빛 하나. 잠들기 전 마음에 닿는 이야기">
+    </a>
+
+    <a class="go-btn" href="https://www.youtube.com/@haru-light-z5x">
+      <span>유튜브 「하루 끝 빛」 바로 가기</span>
+      <span class="play" aria-hidden="true"></span>
+    </a>
+
+    <p class="note">이미지나 버튼을 누르면 유튜브 채널로 연결됩니다</p>
+  </main>
+</body>
+</html>
